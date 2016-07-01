@@ -8,7 +8,7 @@ nsis是一个自动打包软件，一般用于window系统下软件打包。但�
 **注意：以下安装均在windows下**
 
 ## 仓库
-所有相关文件都在git仓库，地址为：git@git.20hn.cn:developer/nsis_package.git。当前部署账号为jfcms部署账号。结合实际情况部署。
+所有相关文件都在git仓库。当前部署账号为jfcms部署账号。结合实际情况部署。
 
 当前仓库文件结构如下：
 
